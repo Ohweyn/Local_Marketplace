@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>{%NAME%} - Local Marketplace</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f4f4; padding: 2rem; }
+    h1 { text-align: center; color: #333; }
+    .item { background: white; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); padding: 2rem; max-width: 500px; margin: 2rem auto; }
+    .item__name { font-size: 1.8rem; font-weight: bold; color: #222; margin-bottom: 1rem; }
+    .item__detail { font-size: 1rem; color: #555; margin: 0.5rem 0; }
+    .item__description { margin-top: 1rem; font-size: 0.95rem; color: #444; line-height: 1.6; }
+    .back-link { display: inline-block; margin-top: 1.5rem; background: #2196f3; color: white; padding: 0.5rem 1rem; border-radius: 5px; text-decoration: none; }
+    .back-link:hover { background: #1976d2; }
+  </style>
+</head>
+<body>
+  <h1>🛒 Local Marketplace</h1>
+  <div class="item">
+    <div class="item__name">{%NAME%}</div>
+    <p class="item__detail">🏷️ Category: {%CATEGORY%}</p>
+    <p class="item__detail">💰 Price: ₱{%PRICE%}</p>
+    <p class="item__detail">🧑 Seller: {%SELLER%}</p>
+    <p class="item__description">{%DESCRIPTION%}</p>
+    <a href="/overview" class="back-link">👈 Back to Overview</a>
+  </div>
+</body>
+</html>

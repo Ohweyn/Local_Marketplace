@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Local Marketplace</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f4f4; padding: 2rem; }
+    h1 { text-align: center; color: #333; }
+    .cards-container { display: flex; flex-wrap: wrap; gap: 2rem; justify-content: center; margin-top: 2rem; }
+    .card { background: white; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); padding: 1.5rem; width: 250px; }
+    .card__name { font-size: 1.2rem; font-weight: bold; margin-bottom: 0.5rem; color: #222; }
+    .card__info p { margin: 0.3rem 0; font-size: 0.95rem; color: #555; }
+    .card__link { display: inline-block; margin-top: 1rem; background: #4caf50; color: white; padding: 0.5rem 1rem; border-radius: 5px; text-decoration: none; font-size: 0.9rem; }
+    .card__link:hover { background: #45a049; }
+  </style>
+</head>
+<body>
+  <h1>🛒 Local Marketplace</h1>
+  <div class="cards-container">
+    {%ITEM_CARDS%}
+  </div>
+</body>
+</html>

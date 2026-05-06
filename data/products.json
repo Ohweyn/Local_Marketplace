@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Second-hand Laptop",
+    "price": 15000,
+    "category": "Electronics",
+    "description": "Good condition, 8GB RAM, 256GB SSD. Minor scratches but fully functional. Great for students.",
+    "seller": "Juan Dela Cruz"
+  },
+  {
+    "id": 2,
+    "name": "Used Study Table",
+    "price": 1500,
+    "category": "Furniture",
+    "description": "Sturdy wooden study table, slightly used but in good condition. Has one drawer for storage.",
+    "seller": "Maria Santos"
+  },
+  {
+    "id": 3,
+    "name": "College Textbooks Bundle",
+    "price": 800,
+    "category": "Books",
+    "description": "Bundle of 5 college textbooks covering Math, English, and Science. All pages complete.",
+    "seller": "Carlo Reyes"
+  },
+  {
+    "id": 4,
+    "name": "Handmade Scented Candles",
+    "price": 350,
+    "category": "Handmade",
+    "description": "Set of 3 locally handmade soy wax candles with lavender, vanilla, and citrus scents.",
+    "seller": "Rosa Lim"
+  },
+  {
+    "id": 5,
+    "name": "Gaming Mouse",
+    "price": 1200,
+    "category": "Electronics",
+    "description": "RGB gaming mouse, brand new.",
+    "seller": "Pedro Cruz"
+  },
+  {
+    "id": 6,
+    "name": "Gaming Keyboard",
+    "price": 1500,
+    "category": "Electronics",
+    "description": "RGB gaming keyboard, second hand.",
+    "seller": "Marie Grace"
+  }
+]
